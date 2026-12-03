@@ -1,37 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://w3.org" width="100%" height="100%">
-  <!-- The foreignObject acts as your full-screen browser viewport -->
+  <!-- The foreignObject tag allows standard HTML to live inside an SVG -->
   <foreignObject x="0" y="0" width="100%" height="100%">
     
-    <!-- Everything inside this <body> works like a normal HTML file -->
-    <body xmlns="http://w3.org" style="margin: 0; padding: 20px; font-family: sans-serif;">
+    <!-- Everything inside this div uses the XHTML namespace so the browser renders it as HTML -->
+    <div xmlns="http://w3.org" style="width: 100%; height: 100%; margin: 0; padding: 0;">
       
       <!-- ========================================== -->
-      <!--      PASTE YOUR HTML, CSS, & JS BELOW      -->
+      <!--       PASTE YOUR HTML CODE BELOW HERE      -->
       <!-- ========================================== -->
 
       <style>
-        button {
-          padding: 10px 16px;
-          font-size: 16px;
-          cursor: pointer;
-        }
+        body, div { font-family: system-ui, sans-serif; }
+        .box { padding: 20px; background: #f0f4f8; border-radius: 8px; margin: 20px; }
+        button { padding: 8px 16px; cursor: pointer; background: #0066cc; color: white; border: none; border-radius: 4px; }
       </style>
 
-      <h1>It works!</h1>
-      <p>This is real HTML running inside a standalone .svg file.</p>
-      <button onclick="sayHello()">Click Me</button>
-
-      <script>
-        function sayHello() {
-          alert("JavaScript is running inside the SVG!");
-        }
-      </script>
+      <div class="box">
+        <h1>This is running inside an .SVG file!</h1>
+        <p>You can put standard HTML tags, CSS styles, and even JavaScript here.</p>
+        <button onclick="alert('JavaScript works inside SVGs too!')">Click Me</button>
+      </div>
 
       <!-- ========================================== -->
-      <!--             END OF YOUR CODE               -->
+      <!--       PASTE YOUR HTML CODE ABOVE HERE      -->
       <!-- ========================================== -->
 
-    </body>
+    </div>
   </foreignObject>
 </svg>
