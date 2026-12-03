@@ -1,260 +1,140 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="100%" height="2800" viewBox="0 0 1200 2800" preserveAspectRatio="xMinYMin meet">
-  <foreignObject x="0" y="0" width="1200" height="2800">
-    <xhtml:html lang="en">
-      <xhtml:head>
-        <xhtml:meta charset="UTF-8" />
-        <xhtml:meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <xhtml:title>Odle Middle School Chronicle | 2026 Edition</xhtml:title>
-        <xhtml:style><![CDATA[
-          :root {
-            --sunset-orange: #ff6b35;
-            --sunset-glow: rgba(255, 107, 53, 0.2);
-            --deep-purple: #2b2b45;
-            --soft-bg: #f8f7fc;
-            --card-bg: #ffffff;
-            --text-main: #2d2d3a;
-            --accent-yellow: #ffbc42;
-            --accent-green: #2ec4b6;
-          }
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1760" viewBox="0 0 1200 1760" role="img" aria-labelledby="title description">
+  <title id="title">The Odle Chronicle — 2026 Edition</title>
+  <desc id="description">A static SVG edition of the Odle Chronicle school-news page. It includes orchestra news, a GPA mystery, a teacher spotlight, a poll preview, lunch, and weather.</desc>
+  <defs>
+    <linearGradient id="headerGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2b45"/>
+      <stop offset="0.55" stop-color="#4a3f75"/>
+      <stop offset="1" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffbc42"/>
+      <stop offset="0.5" stop-color="#ff6b35"/>
+      <stop offset="1" stop-color="#2ec4b6"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#2b2b45" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+      .body { fill: #2d2d3a; font-size: 17px; }
+      .muted { fill: #5c5b69; font-size: 15px; }
+      .cardtitle { fill: #2b2b45; font-size: 23px; font-weight: 700; }
+      .pilltext { font-size: 14px; font-weight: 700; }
+    </style>
+  </defs>
 
-          * { box-sizing: border-box; }
+  <rect width="1200" height="1760" fill="#f8f7fc"/>
 
-          html, body {
-            min-height: 100%;
-            margin: 0;
-          }
+  <!-- Masthead -->
+  <rect width="1200" height="270" fill="url(#headerGradient)"/>
+  <text x="600" y="93" text-anchor="middle" fill="#ffffff" font-size="54" font-weight="800">⚡ The Odle Chronicle</text>
+  <text x="600" y="137" text-anchor="middle" fill="#ffffff" font-size="22">Unbiased, wildly exaggerated, and legendary student journalism.</text>
+  <rect x="286" y="169" width="300" height="40" rx="20" fill="#171725" fill-opacity="0.38" stroke="#ffffff" stroke-opacity="0.35"/>
+  <text x="436" y="195" text-anchor="middle" fill="#ffffff" font-size="15">👑 Owner &amp; Editor-in-Chief: <tspan font-weight="700">Aarav Kasula</tspan></text>
+  <rect x="600" y="169" width="315" height="40" rx="20" fill="#ffbc42"/>
+  <text x="757" y="195" text-anchor="middle" fill="#333333" font-size="15" font-weight="700">📅 Last Updated Wednesday, December 2nd 2026</text>
+  <rect x="0" y="266" width="1200" height="4" fill="url(#accentGradient)"/>
 
-          body {
-            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-            background-color: var(--soft-bg);
-            color: var(--text-main);
-            line-height: 1.6;
-          }
+  <!-- Main column -->
+  <g filter="url(#shadow)">
+    <rect x="55" y="315" width="700" height="265" rx="16" fill="#ffffff"/>
+    <path d="M71 315h668a16 16 0 0 1 16 16v0H55v0a16 16 0 0 1 16-16z" fill="#e63946"/>
+    <text x="84" y="364" class="cardtitle">🎻 Orchestra CONCERT</text>
+    <text x="84" y="408" class="body" font-weight="700">BELLEVUE — The Odle Middle School Philharmonia and</text>
+    <text x="84" y="435" class="body">Debut Orchestra Concert shall happen on 12/2/2026.</text>
+    <text x="84" y="462" class="body">Results of the concert shall be released on Odle News</text>
+    <text x="84" y="489" class="body">after the performance.</text>
+    <text x="84" y="530" class="muted">Debut has practiced after a below-average rehearsal; Philharmonia is</text>
+    <text x="84" y="553" class="muted">expected to perform incredibly.</text>
+  </g>
 
-          header {
-            background: linear-gradient(135deg, var(--deep-purple), #4a3f75, var(--sunset-orange));
-            color: white;
-            text-align: center;
-            padding: 3rem 1rem 2rem;
-            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-            position: relative;
-            overflow: hidden;
-          }
+  <g filter="url(#shadow)">
+    <rect x="55" y="610" width="700" height="440" rx="16" fill="#ffffff"/>
+    <rect x="55" y="610" width="700" height="6" rx="3" fill="#ff6b35"/>
+    <text x="84" y="660" class="cardtitle">📚 The 4.1 Unweighted GPA Mystery</text>
+    <text x="84" y="691" class="cardtitle">Baffles Odle Math Wizards</text>
+    <text x="84" y="735" class="body">In a discovery that has completely broken the laws of academic</text>
+    <text x="84" y="762" class="body">physics, math department records show exactly <tspan font-weight="700">20 students</tspan></text>
+    <text x="84" y="789" class="body">have achieved a <tspan font-weight="700">4.1 unweighted GPA</tspan>.</text>
+    <text x="84" y="830" class="body">On a traditional 4.0 scale, educators are baffled. “We don't even</text>
+    <text x="84" y="857" class="body">know how this is mathematically possible without curving P.E. or</text>
+    <text x="84" y="884" class="body">somehow getting extra credit for breathing.”</text>
+    <rect x="84" y="910" width="642" height="67" rx="8" fill="#fff9f5" stroke="#ff6b35" stroke-width="3"/>
+    <text x="103" y="938" class="muted" font-style="italic">“I didn't even study for my history test, I just stared intensely at</text>
+    <text x="103" y="961" class="muted" font-style="italic">the paper and a 4.1 magically appeared on my report card.” — Anonymous 8th Grader</text>
+    <rect x="84" y="994" width="642" height="38" rx="9" fill="#f4f3fa" stroke="#dcd8ec" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="103" y="1019" fill="#2b2b45" font-size="15" font-weight="700">🕵️‍♂️ Secret Scoop: Faculty may offer extra credit for solving the mystery!</text>
+  </g>
 
-          header::after {
-            content: '';
-            position: absolute;
-            bottom: 0; left: 0; right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--accent-yellow), var(--sunset-orange), var(--accent-green));
-          }
+  <g filter="url(#shadow)">
+    <rect x="55" y="1080" width="700" height="250" rx="16" fill="#ffffff"/>
+    <rect x="55" y="1080" width="700" height="6" rx="3" fill="#ff6b35"/>
+    <text x="84" y="1130" class="cardtitle">🧪 Faculty Spotlight: How is Mr. Scott</text>
+    <text x="84" y="1159" class="cardtitle">Still This Chill?</text>
+    <text x="84" y="1202" class="body">Science classrooms across Odle are chaotic ecosystems, but</text>
+    <text x="84" y="1229" class="body">Room 204 remains an oasis of pure tranquility. Mr. Scott is</text>
+    <text x="84" y="1256" class="body">widely acclaimed by students as the most chill science teacher.</text>
+    <text x="84" y="1295" class="muted">Students work on OneNote lessons while watching Magic School Bus.</text>
+  </g>
 
-          header h1 {
-            margin: 0;
-            font-size: clamp(2rem, 5vw, 3rem);
-            letter-spacing: 1px;
-            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
-          }
+  <!-- Sidebar -->
+  <g filter="url(#shadow)">
+    <rect x="785" y="315" width="360" height="475" rx="16" fill="#ffffff"/>
+    <rect x="785" y="315" width="360" height="6" rx="3" fill="#ff6b35"/>
+    <text x="813" y="365" class="cardtitle">📊 Odle Live Poll</text>
+    <text x="813" y="399" class="muted" font-weight="700">Where is Ishaan actually right now?</text>
+    <g fill="#f4f3fa">
+      <rect x="810" y="425" width="310" height="53" rx="10"/>
+      <rect x="810" y="490" width="310" height="53" rx="10"/>
+      <rect x="810" y="555" width="310" height="53" rx="10"/>
+      <rect x="810" y="620" width="310" height="53" rx="10"/>
+    </g>
+    <g fill="none" stroke="#ff6b35" stroke-width="2">
+      <circle cx="835" cy="451" r="9"/><circle cx="835" cy="516" r="9"/><circle cx="835" cy="581" r="9"/><circle cx="835" cy="646" r="9"/>
+    </g>
+    <g class="body" font-size="15">
+      <text x="856" y="457">Speedrunning video games</text>
+      <text x="856" y="522">Stuck in Seattle traffic</text>
+      <text x="856" y="587">Eating infinite dim sum</text>
+      <text x="856" y="652">All of the above</text>
+    </g>
+    <rect x="810" y="700" width="310" height="48" rx="10" fill="url(#headerGradient)"/>
+    <text x="965" y="730" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">Vote in the HTML edition</text>
+    <text x="965" y="770" text-anchor="middle" fill="#777583" font-size="12">This SVG is a static visual; poll controls are not interactive.</text>
+  </g>
 
-          header p { margin: 0.5rem 0 0; font-size: 1.25rem; opacity: 0.95; }
+  <g filter="url(#shadow)">
+    <rect x="785" y="820" width="360" height="205" rx="16" fill="#ffffff"/>
+    <rect x="785" y="820" width="360" height="6" rx="3" fill="#ff6b35"/>
+    <text x="813" y="870" class="cardtitle">📢 Lunch Menu Watch</text>
+    <text x="813" y="916" class="body" font-weight="700">Today's Special:</text>
+    <text x="813" y="944" class="body">Super Garlic Bread™ (vegetarian)</text>
+    <text x="813" y="971" class="body">and Marinara Sauce.</text>
+    <text x="813" y="1005" class="muted">Survival Rate: 90%.</text>
+  </g>
 
-          .owner-banner, .date-badge {
-            display: inline-block;
-            margin: 0.8rem 5px 0;
-            padding: 0.3rem 1rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-          }
+  <g filter="url(#shadow)">
+    <rect x="785" y="1055" width="360" height="220" rx="16" fill="#ffffff"/>
+    <rect x="785" y="1055" width="360" height="6" rx="3" fill="#ff6b35"/>
+    <text x="813" y="1105" class="cardtitle">🏆 Weather Report</text>
+    <text x="813" y="1150" class="body" font-weight="700">Bellevue, WA: 52°F</text>
+    <text x="813" y="1180" class="body">Classic 2026 drizzle. Perfect</text>
+    <text x="813" y="1207" class="body">weather to stay inside and pretend</text>
+    <text x="813" y="1234" class="body">you did your science homework.</text>
+  </g>
 
-          .owner-banner {
-            background: rgba(0, 0, 0, 0.25);
-            letter-spacing: 0.5px;
-            border: 1px solid rgba(255,255,255,0.2);
-          }
+  <!-- Helpful route to the actual interactive HTML version -->
+  <a xlink:href="https://akasula09.github.io/Odle-News/FINAL.html" target="_blank" aria-label="Open the interactive Odle Chronicle HTML edition">
+    <rect x="785" y="1310" width="360" height="58" rx="12" fill="#2b2b45"/>
+    <text x="965" y="1346" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">Open interactive HTML edition ↗</text>
+  </a>
 
-          .date-badge {
-            background-color: var(--accent-yellow);
-            color: #333;
-            border-radius: 20px;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-          }
-
-          .container { max-width: 1100px; margin: 2.5rem auto; padding: 0 1.5rem; }
-          .grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 2rem; }
-
-          .card {
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 2rem;
-            margin-bottom: 2rem;
-            box-shadow: 0 8px 30px rgba(43, 43, 69, 0.06);
-            border-top: 5px solid var(--sunset-orange);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-          }
-
-          .card:hover { transform: translateY(-3px); box-shadow: 0 12px 35px rgba(43, 43, 69, 0.1); }
-          .card h2 { margin-top: 0; color: var(--deep-purple); font-size: 1.5rem; }
-          .breaking { border-top-color: #e63946; background: linear-gradient(180deg, #fffcfc 0%, #fff 100%); }
-
-          .poll-options label {
-            display: flex;
-            align-items: center;
-            background: #f4f3fa;
-            padding: 0.85rem 1rem;
-            margin: 0.6rem 0;
-            border-radius: 10px;
-            cursor: pointer;
-            transition: all 0.2s;
-            font-weight: 500;
-            border: 2px solid transparent;
-          }
-
-          .poll-options label:hover { background: var(--sunset-glow); border-color: var(--sunset-orange); }
-          .poll-options input { margin-right: 12px; accent-color: var(--sunset-orange); transform: scale(1.2); }
-
-          .poll-btn {
-            margin-top: 1rem;
-            width: 100%;
-            padding: 0.75rem;
-            background: linear-gradient(135deg, var(--sunset-orange), #ff8e53);
-            color: white;
-            border: none;
-            border-radius: 10px;
-            font-weight: bold;
-            font-size: 1rem;
-            cursor: pointer;
-            transition: opacity 0.2s, transform 0.1s;
-            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
-          }
-
-          .poll-btn:hover { opacity: 0.9; }
-          .poll-btn:active { transform: scale(0.98); }
-
-          details.secret-archive {
-            background: #f4f3fa;
-            border-radius: 10px;
-            padding: 1rem 1.25rem;
-            margin-top: 1rem;
-            border: 2px dashed #dcd8ec;
-            transition: background 0.2s;
-          }
-
-          details.secret-archive[open] { background: #fff; border-color: var(--sunset-orange); border-style: solid; }
-          summary { font-weight: bold; color: var(--deep-purple); cursor: pointer; font-size: 1.05rem; }
-          summary:hover { color: var(--sunset-orange); }
-          .quote { font-style: italic; border-left: 4px solid var(--sunset-orange); background: #fff9f5; padding: 1rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; color: #444; }
-
-          footer {
-            text-align: center;
-            padding: 2.5rem;
-            background: var(--deep-purple);
-            color: white;
-            font-size: 0.9rem;
-            margin-top: 4rem;
-          }
-
-          footer p { margin: 0.3rem 0; opacity: 0.9; }
-
-          @media (max-width: 768px) {
-            .grid { grid-template-columns: 1fr; gap: 0; }
-            .container { margin: 1.5rem auto; padding: 0 1rem; }
-            .card { padding: 1.35rem; }
-            header { padding: 2rem 1rem 1.5rem; }
-          }
-        ]]></xhtml:style>
-      </xhtml:head>
-      <xhtml:body>
-        <header>
-          <h1>⚡ The Odle Chronicle</h1>
-          <p>Unbiased, wildly exaggerated, and legendary student journalism.</p>
-          <div>
-            <div class="owner-banner">👑 Owner &amp; Editor-in-Chief: <strong>Aarav Kasula</strong></div>
-            <div class="date-badge">📅 Last Updated Wednesday, December 2nd 2026</div>
-          </div>
-        </header>
-
-        <div class="container">
-          <div class="grid">
-            <main>
-              <div class="card breaking">
-                <h2>Orchestra CONCERT</h2>
-                <p><strong>BELLEVUE —</strong> The Odle Middle School Philharmonia and Debut Orchestra Concert shall happen on 12/2/2026. Results of the concert shall be released on Odle News after the performance.</p>
-                <p>The concert is expected to be decent, with Debut doing below average at rehearsal, but they have practiced. Philharmonia, however, shall undoubtedly perform incredibly.</p>
-              </div>
-
-              <div class="card">
-                <h2>📚 The 4.1 Unweighted GPA Mystery Baffles Odle Math Wizards</h2>
-                <p>In a discovery that has completely broken the laws of academic physics, math department records show that exactly <strong>20 students</strong> have achieved a <strong>4.1 unweighted GPA</strong>.</p>
-                <p>On a traditional 4.0 scale, educators are baffled. <em>“We don't even know how this is mathematically possible without curving P.E. or somehow getting extra credit for breathing.”</em></p>
-
-                <div class="quote">“I didn't even study for my history test, I just stared intensely at the paper and a 4.1 magically appeared on my report card.” — Anonymous Odle 8th Grader</div>
-
-                <details class="secret-archive">
-                  <summary>🕵️‍♂️ Click to read classified faculty file (Secret Scoop)</summary>
-                  <p style="margin-top: 1rem;">According to leaked documents from the faculty lounge, teachers are considering offering extra credit if students can successfully explain why school starts so early. The mystery remains unsolved.</p>
-                </details>
-              </div>
-
-              <div class="card">
-                <h2>🧪 Faculty Spotlight: How is Mr. Scott Still This Chill?</h2>
-                <p>Science classrooms across Odle are chaotic ecosystems, but Room 204 remains an oasis of pure tranquility. Mr. Scott, widely acclaimed by students as the most chill science teacher, keeps the classroom calm through it all.</p>
-                <p>Even while students do work, Mr. Scott is always chill, just letting students watch Magic School Bus as they work on their fun, engaging OneNote lessons.</p>
-              </div>
-            </main>
-
-            <aside>
-              <div class="card">
-                <h2>📊 Odle Live Poll (2026)</h2>
-                <p><strong>Where is Ishaan actually right now?</strong></p>
-                <form class="poll-options" id="pollForm">
-                  <label><input type="radio" name="poll" value="1" required="required" /> Speedrunning video games</label>
-                  <label><input type="radio" name="poll" value="2" /> Stuck in Seattle traffic</label>
-                  <label><input type="radio" name="poll" value="3" /> Eating infinite dim sum</label>
-                  <label><input type="radio" name="poll" value="4" /> All of the above</label>
-                  <button type="submit" class="poll-btn" id="pollBtn">Vote!</button>
-                </form>
-                <p id="pollResult" style="text-align:center; font-weight:bold; color:var(--sunset-orange); margin-top:1rem; display:none;"></p>
-              </div>
-
-              <div class="card">
-                <h2>📢 Lunch Menu Watch</h2>
-                <p><strong>Today's Special:</strong> Super Garlic Bread™ (vegetarian) and Marinara Sauce.</p>
-                <p><em>Survival Rate:</em> 90%.</p>
-              </div>
-
-              <div class="card">
-                <h2>🏆 Weather Report</h2>
-                <p><strong>Bellevue, WA:</strong> 52°F and classic 2026 drizzle. Perfect weather to stay inside and pretend you did your science homework.</p>
-              </div>
-            </aside>
-          </div>
-        </div>
-
-        <footer>
-          <p>© 2026 Odle Middle School Chronicle.</p>
-          <p>Owned, curated, and legally protected by <strong>Aarav Kasula</strong>.</p>
-        </footer>
-
-        <xhtml:script><![CDATA[
-          (function () {
-            const pollForm = document.getElementById('pollForm');
-            const pollBtn = document.getElementById('pollBtn');
-            const pollResult = document.getElementById('pollResult');
-
-            pollForm.addEventListener('submit', function (event) {
-              event.preventDefault();
-              pollForm.querySelectorAll('input[type="radio"]').forEach(function (radio) {
-                radio.disabled = true;
-              });
-              pollBtn.style.display = 'none';
-              pollResult.style.display = 'block';
-              pollResult.textContent = '🎉 Vote recorded! Thanks for making your voice heard, chief.';
-            });
-          }());
-        ]]></xhtml:script>
-      </xhtml:body>
-    </xhtml:html>
-  </foreignObject>
+  <!-- Footer -->
+  <rect x="0" y="1415" width="1200" height="345" fill="#2b2b45"/>
+  <rect x="0" y="1415" width="1200" height="4" fill="url(#accentGradient)"/>
+  <text x="600" y="1490" text-anchor="middle" fill="#ffffff" font-size="18">© 2026 Odle Middle School Chronicle.</text>
+  <text x="600" y="1525" text-anchor="middle" fill="#ffffff" fill-opacity="0.9" font-size="16">Owned, curated, and legally protected by <tspan font-weight="700">Aarav Kasula</tspan>.</text>
+  <text x="600" y="1600" text-anchor="middle" fill="#c9c7d7" font-size="14">A static SVG edition — use the link above for the interactive poll.</text>
 </svg>
